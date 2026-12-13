@@ -1,0 +1,29 @@
+---
+const { src, alt = "", h1, h3, p } = Astro.props;
+---
+
+<div class="relative h-74 w-64 rounded-xl border-2 border-gray-300 bg-white p-10">
+  <div
+    class="absolute inset-y-8 left-8 w-1"
+    style="background-color: #B1D469"
+  ></div>
+
+  <div
+    class="absolute -top-10 -left-10 flex h-20 w-20 items-center justify-center rounded-full"
+    style="background-color: #B1D469"
+  >
+    {src && (
+      <img
+        src={src}
+        alt={alt}
+        class="absolute bottom-1 right-1 h-5 w-5 object-contain"
+      />
+    )}
+  </div>
+
+  <div class="flex h-full flex-col items-center justify-center pl-3 text-center">
+    <h1 class="text-lg font-bold text-gray-900">{h1}</h1>
+    {h3 && <h3 class="mt-2 text-sm font-semibold">{h3}</h3>}
+    <p class="mt-1 text-sm text-gray-600">{p}</p>
+  </div>
+</div>
