@@ -1,15 +1,223 @@
 ---
 import MainLayout from "../layouts/MainLayout.astro";
-import Button from '../components/Button.astro';
-import Link from '../components/Link.astro';
-import { Image } from 'astro:assets';
-import thumbsup from "../assets/images/thumbsup.png";
+import Button from "../components/Button.astro";
+import Link from "../components/Link.astro";
+import Card1 from "../components/Card1.astro";
+import Footer from "../components/Footer.astro";
 ---
+
 <MainLayout title="Titel">
-	<article>
-		<h1>Index overskrift</h1>
-		<Button>Klik!</Button>
-		<p>Link til <Link href="https://www.kea.dk" target="_blank">En anden side</Link></p>
-		<Image src={thumbsup} alt=""></Image>
-	</article>
+  <!--Hero sektion -->
+  <article>
+    <section class="relative w-full h-[100vh] overflow-hidden">
+      <img
+        src="/hero_index_img.webp"
+        alt="Hero billede"
+        class="absolute inset-0 w-full h-full object-cover block"
+      />
+      <div class="absolute top-4 right-4 ml-50 md:ml-200 mt-30 text-wrap text-white font-extrabold drop-shadow-lg z-20">
+        <h1 class="m-0 text-2xl md:text-4xl">
+          MED <i>DIN</i> HJÆLP KAN HJEMLØSE FÅ ET MÅLTID
+        </h1>
+      </div>
+    </section>
+  </article>
+
+  <!-- Om os sektion -->
+  <article>
+    <section class="flex flex-col gap-10 px-6 py-16 lg:grid lg:grid-cols-2 lg:items-center lg:gap-16 lg:px-16 lg:py-24">
+      <div
+        class="relative border-l-4 pl-6 lg:pl-10"
+        style="border-color: #B1D469;"
+      >
+        <img
+          src="/SVG/hammer.svg"
+          alt="Reparation"
+          class="absolute -top-14 left-0 h-12 w-12 -translate-x-1/2 bg-white p-1"
+        />
+
+        <h1 class="mb-6 text-3xl font-bold lg:text-5xl">Find Repair Cafe</h1>
+        <p class="mb-4">
+          Repair Café Danmark er en landsdækkende non-profit forening, der
+          støtter lokale reparationsfællesskaber med rådgivning, værktøj og
+          forsikring for at mindske ressourcespild.
+        </p>
+        <p class="mb-4">
+          Repair Café Danmark er en landsdækkende non-profit forening, der
+          støtter og koordinerer de lokale reparationscaféer over hele landet.
+          Vores mål er at gøre op med brug-og-smid-væk-kulturen og skabe lokale
+          mødesteder, hvor frivillige ildsjæle og borgere i fællesskab reparerer
+          defekte hverdagsting kvit og frit.
+        </p>
+        <p class="mb-8">
+          Vi arbejder for, at reparation skal være det naturlige førstevalg. På
+          nationalt plan hjælper vi nye caféer godt i gang med starthjælp,
+          værktøj og forsikring, mens vi på europæisk plan kæmper for
+          forbrugernes ret til at reparere som aktivt medlem af Right to
+          Repair-kampagnen.
+        </p>
+
+        <Button>
+          <Link style="" href="/findRepairCafe">
+            Find Repair Cafe
+          </Link>
+        </Button>
+      </div>
+
+      <div class="overflow-hidden rounded-2xl">
+        <img
+          src="/hvemervi_img.webp"
+          alt="Frivillige i Repair Cafe"
+          class="h-full w-full object-cover"
+        />
+      </div>
+    </section>
+  </article>
+
+  <!--Cards -->
+  <section
+    class="w-full px-6 py-16 lg:px-12"
+    style="background-color: #F5F8ED;"
+  >
+    <div class="mx-auto flex max-w-7xl flex-col items-center gap-10 lg:flex-row lg:flex-nowrap lg:justify-between">
+      <Card1
+        src="/SVG/hammer.svg"
+        alt="Hammer"
+        h1="Reparer"
+        h3="Giv ting nyt liv"
+        p="Få hjælp til at reparere dine defekte hverdagsting."
+      />
+
+      <Card1
+        src="/SVG/thread.svg"
+        alt="Sytråd"
+        h1="Del"
+        h3="Fællesskab"
+        p="Mød frivillige og andre, der vil forebygge madspild."
+      />
+
+      <Card1
+        h1="Lær"
+        h3="Nye færdigheder"
+        p="Få råd, værktøj og praktisk erfaring under vejledning."
+      />
+
+      <Card1
+        h1="Spild mindre"
+        h3="Vælg reparation"
+        p="Gør reparation til det naturlige førstevalg og spar ressourcer."
+      />
+    </div>
+  </section>
+
+  <!-- Vores vision -->
+  <article>
+    <section class="flex flex-col gap-10 px-6 py-16 lg:grid lg:grid-cols-2 lg:items-center lg:gap-16 lg:px-16 lg:py-24">
+      <div
+        class="relative border-l-4 pl-6 lg:pl-10"
+        style="border-color: #B1D469;"
+      >
+        <img
+          src="/SVG/hammer.svg"
+          alt="Reparation"
+          class="absolute -top-14 left-0 h-12 w-12 -translate-x-1/2 bg-white p-1"
+        />
+
+        <h1 class="mb-6 text-3xl font-bold lg:text-5xl">Vores vision</h1>
+        <p class="mb-4">
+          Repair Café Danmark arbejder for et samfund, hvor reparation er det
+          naturlige førstevalg frem for at kassere og købe nyt. Vi vil gøre op
+          med brug-og-smid-væk-kulturen og skabe stærke lokale fællesskaber,
+          hvor viden, værktøj og reparationsglæde deles på tværs af
+          generationer.
+        </p>
+        <p class="mb-4">
+          Vores vision bygger på tre grundlæggende pejlemærker:
+        </p>
+        <ul class="list-disc pl-6 mb-8">
+          <li>
+            Reparation tilgængelig for alle: At alle borgere i hele landet har
+            nem og gratis adgang til et lokalt værkstedsfællesskab, hvor de kan
+            få hjælp til selvhjælp.
+          </li>
+          <li>
+            Reparation som førstevalg: At reparation bliver det naturlige
+            førstevalg Cirkulær omstilling i praksis: At reducere affaldsmængder
+            og mindske råstofforbruget ved at forlænge levetiden på elektronik,
+            tekstiler, inventar og brugsgenstande.
+          </li>
+          <li>
+            Retten til at reparere: At skabe reel forbrugerret til holdbare
+            produkter, reservedele og reparationsmanualer gennem nationalt og
+            europæisk samarbejde.
+          </li>
+        </ul>
+
+        <Button>
+          <Link style="" href="/findRepairCafe">
+            Find Repair Cafe
+          </Link>
+        </Button>
+      </div>
+
+      <div class="overflow-hidden rounded-2xl">
+        <img
+          src="/voresmission_img.webp"
+          alt="Frivillige i Repair Cafe"
+          class="h-full w-full object-cover"
+        />
+      </div>
+    </section>
+  </article>
+
+  <!-- Hvad kan repareres -->
+  <article>
+    <section class="flex flex-col-reverse gap-10 px-6 py-16 lg:grid lg:grid-cols-2 lg:items-center lg:gap-16 lg:px-16 lg:py-24">
+      <div class="overflow-hidden rounded-2xl lg:order-1">
+        <img
+          src="/hvadkanrepareres_img.webp"
+          alt="Frivillige i Repair Cafe"
+          class="h-full w-full object-cover"
+        />
+      </div>
+
+      <div
+        class="relative border-l-4 pl-6 lg:order-2 lg:border-l-0 lg:border-r-4 lg:pl-0 lg:pr-10"
+        style="border-color: #B1D469;"
+      >
+        <img
+          src="/SVG/hammer.svg"
+          alt="Reparation"
+          class="absolute -top-14 left-0 h-12 w-12 -translate-x-1/2 bg-white p-1 lg:left-auto lg:right-0 lg:translate-x-1/2"
+        />
+
+        <h1 class="mb-6 text-3xl font-bold lg:text-5xl">Hvad kan repareres?</h1>
+        <p class="mb-4">
+          Repair Café Danmark er en landsdækkende non-profit forening, der
+          støtter lokale reparationsfællesskaber med rådgivning, værktøj og
+          forsikring for at mindske ressourcespild.
+        </p>
+        <p class="mb-4">
+          Repair Café Danmark er en landsdækkende non-profit forening, der
+          støtter og koordinerer de lokale reparationscaféer over hele landet.
+          Vores mål er at gøre op med brug-og-smid-væk-kulturen og skabe lokale
+          mødesteder, hvor frivillige ildsjæle og borgere i fællesskab reparerer
+          defekte hverdagsting kvit og frit.
+        </p>
+        <p class="mb-8">
+          Vi arbejder for, at reparation skal være det naturlige førstevalg. På
+          nationalt plan hjælper vi nye caféer godt i gang med starthjælp,
+          værktøj og forsikring, mens vi på europæisk plan kæmper for
+          forbrugernes ret til at reparere som aktivt medlem af Right to
+          Repair-kampagnen.
+        </p>
+
+        <Button>
+          <Link style="" href="/findRepairCafe">
+            Find Repair Cafe
+          </Link>
+        </Button>
+      </div>
+    </section>
+  </article>
 </MainLayout>
