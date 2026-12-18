@@ -1,0 +1,206 @@
+---
+import MainLayout from "../layouts/MainLayout.astro";
+import Button from "../components/Button.astro";
+import Link from "../components/Link.astro";
+import Card3 from "../components/Card3.astro";
+---
+
+<MainLayout title="Det kan fikses">
+  <!--Hero sektion -->
+  <article>
+    <section class="relative w-full h-[100vh] overflow-hidden">
+      <img
+        src="/hero_hkr-img.webp"
+        alt="Hero billede"
+        class="absolute inset-0 w-full h-full object-cover block"
+      />
+      <div class="absolute inset-0 z-20 flex flex-col items-center justify-center px-6 text-center text-white">
+        <h1 class="mb-6 text-3xl font-extrabold drop-shadow-lg md:text-5xl">
+          Det kan fikses!
+        </h1>
+      </div>
+    </section>
+  </article>
+
+  <article>
+    <section class="flex flex-col items-center mb-40 px-6 py-16md:px-12 md:py-24">
+      <div
+        class="mx-auto mb-16 h-1 w-40"
+        style="background-color: #B1D469"
+        aria-hidden="true"
+      ></div>
+
+      <h1 class="mb-6 mx-20 md:mx-25 text-left text-3xl font-bold md:text-5xl">
+        Det kan fikses!
+        <br />
+        Reparation nytter
+      </h1>
+      <div class="max-w-3xl text-base leading-relaxed md:text-lg">
+        <p class="mb-4 mx-20 md:mx-25">
+          Er din elkedel holdt op med at varme, lynlåsen gået i baglås, eller
+          lampen begyndt at blinke? Så er der måske stadig håb. Se her, hvad der
+          typisk lader sig reparere i en Repair Café.
+        </p>
+        <p class="mb-4 mx-20 md:mx-25">
+          I landets Repair Caféer undersøger frivillige fiksere og gæster i
+          fællesskab, hvad der er galt. Gæster deltager så vidt muligt selv ved
+          reparationsbordet, hvor fejlen undersøges og reparationen sker i
+          fællesskab. Vores data viser, at mere end 70% af alle medbragte
+          genstande kan repareres!
+        </p>
+        <div class="absolute inset-y-275 md:inset-y-262 z-10">
+          <img src="/SVG/visual-data.svg" alt="Visuel data" />
+        </div>
+      </div>
+      <div class="relative w-full lg:h-0 intersect:animate-flip-down intersect:duration-9000">
+        <aside
+          aria-labelledby="repair-facts-title"
+          class="relative mx-auto mt-45 h-76 w-76 -rotate-[-16deg] p-5 shadow-lg lg:absolute lg:right-0 lg:top-0 lg:mx-5 lg:mt-0"
+          style="background-color: #EFB7BA;"
+        >
+          <h3 id="repair-facts-title" class="mb-2 text-sm font-bold">
+            For alles sikkerhed kan vi ikke hjælpe med:
+          </h3>
+          <ul class="list-disc space-y-1 pl-4 text-xs leading-5">
+            <li>
+              <b>Mikrobølgeovne og højspænding:</b> Apparater, hvor der kan være
+              højspænding, selv efter stikket er trukket ud.
+            </li>
+            <li>
+              <b>Faste bygningsinstallationer:</b> El-arbejde i bygningens faste
+              installationer, kræver autoriseret el-installatør.
+            </li>
+            <li>
+              <b>Erhvervsudstyr og videresalg:</b> Vi er til for private og
+              reparerer ikke genstande til kommerciel drift eller videresalg.
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </article>
+
+  <section class="px-12 py-16 md:px-12 lg:px-30 lg:py-24">
+    <div class="mx-auto max-w-7xl">
+      <h1 class="mb-12 text-center text-3xl font-bold md:text-5xl">
+        Hverdagens ting får nyt liv i Repair Cafe:
+      </h1>
+      <div class="grid grid-cols-1 gap-12 lg:grid-cols-3">
+        <Card3
+          src="/SVG/object_1.svg"
+          alt="Håndmixer"
+          h3="Småelektronik og apparater"
+          p="Brødristere, stavblendere, støvsugere, elkedler, strygejern og bordlamper. Ofte er fejlen en slidt ledning eller udløst termosikring."
+        />
+        <Card3
+          src="/SVG/object_2.svg"
+          alt="Tøj"
+          h3="Tøj og tekstiler"
+          p="Huller, løse sømme og ødelagte lynlåse kan ofte repareres, så tøjet kan bruges igen."
+        />
+        <Card3
+          src="/SVG/object_3.svg"
+          alt="Bamse"
+          h3="Legetøj"
+          p="En bamse med en løs søm eller et hul kan måske få en kærlig reparation."
+        />
+        <Card3
+          src="/SVG/object_4.svg"
+          alt="Cykel"
+          h3="Cykler"
+          p="En fixer kan hjælpe med at undersøge simple problemer med cyklen."
+        />
+        <Card3
+          src="/SVG/object_5.svg"
+          alt="Bærbar computer"
+          h3="Computere"
+          p="En computer med småfejl kan undersøges, så du bliver klogere på, hvad der kan repareres."
+        />
+        <Card3
+          src="/SVG/object_6.svg"
+          alt="Højttaler"
+          h3="Højttalere"
+          p="En højttaler, der ikke virker som den skal, kan undersøges for mulige fejl."
+        />
+      </div>
+    </div>
+  </section>
+
+  <section class="px-6 py-16 md:px-12 lg:px-20">
+    <div
+      class="mx-auto mb-16 h-1 w-40"
+      style="background-color: #B1D469"
+      aria-hidden="true"
+    ></div>
+    <h1 class="mb-10 text-center text-3xl font-bold md:text-5xl">
+      Manualer - fiks dine ting hjemmefra
+    </h1>
+    <div class="mx-auto grid max-w-7xl grid-cols-1 gap-10 md:grid-cols-4 md:gap-8">
+      <a
+        href="https://repaircafedanmark.dk/pc-redningstjenesten-giv-din-gamle-pc-nyt-liv/"
+        class="block transition-transform duration-300 hover:scale-105 focus:scale-105"
+      >
+        <img
+          src="/SVG/Manual1.svg"
+          alt="Reparation manual 1"
+          class="h-auto w-full object-cover"
+        />
+      </a>
+      <a
+        href="https://repaircafedanmark.dk/knapceller/"
+        class="block transition-transform duration-300 hover:scale-105 focus:scale-105"
+      >
+        <img
+          src="/SVG/Manual2.svg"
+          alt="Reparation manual 2"
+          class="h-auto w-full object-cover"
+        />
+      </a>
+      <a
+        href="https://repaircafedanmark.dk/termosikring/"
+        class="block transition-transform duration-300 hover:scale-105 focus:scale-105"
+      >
+        <img
+          src="/SVG/Manual3.svg"
+          alt="Reparation manual 3"
+          class="h-auto w-full object-cover"
+        />
+      </a>
+      <a
+        href="https://repaircafedanmark.dk/reparation-af-plastik/"
+        class="block transition-transform duration-300 hover:scale-105 focus:scale-105"
+      >
+        <img
+          src="/SVG/Manual4.svg"
+          alt="Reparation manual 4"
+          class="h-auto w-full object-cover"
+        />
+      </a>
+    </div>
+    <div
+      class="mx-auto mt-16 h-1 w-40"
+      style="background-color: #B1D469"
+      aria-hidden="true"
+    ></div>
+  </section>
+
+  <section class="px-6 py-16 text-left md:px-12 md:py-24 lg:px-20">
+    <div class="mx-auto max-w-3xl">
+      <h1 class="mb-6 mx-20 text-left text-3xl font-bold md:mx-25 md:text-5xl">
+        Professionelle reparationer
+      </h1>
+      <p class="mb-4 mx-20 text-base leading-relaxed md:mx-25 md:text-lg">
+        Ønsker du en reparation med skriftlig garanti, har du apparater med
+        erhvervsmæssigt formål, eller mangler der tid til selv at deltage ved
+        reparationsbordet, kan du henvende dig til professionelle reparatører.
+      </p>
+      <div class="mx-20 md:mx-25">
+        <Button>
+          <Link href="https://repaircafedanmark.dk/reparationsvirksomheder/">
+            Se muligheder
+          </Link>
+        </Button>
+      </div>
+    </div>
+  </section>
+</MainLayout>

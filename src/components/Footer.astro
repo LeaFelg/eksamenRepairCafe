@@ -1,3 +1,28 @@
+---
+const galleryImages = [
+  { src: "/Footerimg1.webp", alt: "Frivillige i Repair Café" },
+  { src: "/Footerimg2.webp", alt: "Reparation i fællesskab" },
+  { src: "/Footerimg3.webp", alt: "Repair Café fællesskab" },
+  { src: "/Footerimg4.webp", alt: "Repair Café aktivitet" },
+  { src: "/Footerimg5.webp", alt: "Glade Repair Café deltagere" },
+];
+---
+
+<section
+  class="grid h-32 w-full grid-cols-3 gap-0 sm:h-40 md:h-56 md:grid-cols-5 lg:h-64"
+  aria-label="Billeder fra Repair Café"
+>
+  {galleryImages.map((image, index) => (
+    <img
+      src={image.src}
+      alt={image.alt}
+      class={`block h-full w-full object-cover ${
+        index >= 3 ? "hidden md:block" : ""
+      }`}
+    />
+  ))}
+</section>
+
 <footer class="bg-black px-6 py-12 text-white md:px-16 md:py-16">
   <div class="mx-auto flex max-w-7xl flex-col gap-10 md:flex-row md:items-center md:gap-16">
     <img
@@ -7,10 +32,11 @@
     />
 
     <div class="w-full md:max-w-2xl">
-      <h1 class="mb-4 text-3xl font-bold md:text-4xl">Hold dig opdateret</h1>
+      <h1 class="mb-4 text-3xl font-bold md:text-4xl">
+        Tilmeld dig vores nyhedsbrev:
+      </h1>
       <p class="mb-6 max-w-xl text-base">
-        Få nyheder og inspiration fra Repair Café Danmark direkte i din
-        indbakke.
+        Genbrug og reparation under samme tag: nyt samarbejde med Røde Kors
       </p>
 
       <form class="flex gap-3" action="#" method="post">
@@ -26,11 +52,114 @@
         />
         <button
           type="submit"
-          class="rounded-xl bg-[#B1D469] px-6 py-3 font-bold text-black shadow-[0_3px_0_#6d7e43] transition-colors hover:bg-[#9abd58]"
+          class="rounded-xl bg-[#B1D469] px-6 py-3 font-bold text-black shadow-[0_3px_0_#6d7e43] transition-colors hover:bg-[#FF751F] hover:text-white"
         >
           Tilmeld
         </button>
       </form>
     </div>
   </div>
+
+  <nav class="mt-12 font-courier [&_a]:hover:font-bold [&_a]:hover:underline [&_a]:hover:text-white">
+    <div class="mx-auto grid max-w-7xl grid-cols-1 gap-8 py-12 sm:grid-cols-2 md:pl-[288px] lg:grid-cols-4">
+      <div>
+        <h3 class="mb-4 font-bold">Aktuelt</h3>
+        <ul class="space-y-2">
+          <li>
+            <a href="#" class="text-white hover:font-bold hover:underline">
+              Repairfestival 2026
+            </a>
+          </li>
+          <li>
+            <a href="#" class="text-white hover:font-bold">
+              Reparationsprisen
+            </a>
+          </li>
+          <li>
+            <a href="#" class="text-white hover:font-bold">
+              Klimaberegner
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="mb-4 font-bold">Kom i gang</h3>
+        <ul class="space-y-2">
+          <li>
+            <a href="#" class="text-white hover:font-bold">
+              Start repair cafe
+            </a>
+          </li>
+          <li>
+            <a href="#" class="text-white hover:font-bold">
+              Skab interessen
+            </a>
+          </li>
+          <li>
+            <a href="#" class="text-white hover:font-bold">
+              Drift af repair cafe
+            </a>
+          </li>
+          <li>
+            <a href="#" class="text-white hover:font-bold">
+              Guides
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="mb-4 font-bold">Om</h3>
+        <ul class="space-y-2">
+          <li>
+            <a href="#" class="text-white hover:font-bold">
+              Om foreningen
+            </a>
+          </li>
+          <li>
+            <a href="#" class="text-white hover:font-bold">
+              Vision og mission
+            </a>
+          </li>
+          <li>
+            <a href="#" class="text-white hover:font-bold">
+              Sekratariatet
+            </a>
+          </li>
+          <li>
+            <a href="#" class="text-white hover:font-bold">
+              Bestyrelsen
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="mb-4 font-bold">Kontakt</h3>
+        <ul class="space-y-2">
+          <li>
+            <a href="#" class="text-white hover:font-bold">
+              Kontakt os
+            </a>
+          </li>
+          <li>
+            <a href="#" class="text-white hover:font-bold">
+              Presse
+            </a>
+          </li>
+          <li>
+            <a href="#" class="text-white hover:font-bold">
+              Find Repair Cafe
+            </a>
+          </li>
+          <li>
+            <a href="#" class="hover:text-[#B1D469]">
+              Bliv frivillig
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
 </footer>

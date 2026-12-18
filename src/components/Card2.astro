@@ -1,0 +1,25 @@
+---
+const { src, alt = "", h2, italic, p, href = "#" } = Astro.props;
+---
+
+<article class="w-full overflow-hidden rounded-xl border border-gray-300 bg-white">
+  {src && (
+    <img src={src} alt={alt} class="mt-0 block h-56 w-full object-cover" />
+  )}
+
+  <div class="px-6 py-5">
+    <h2 class="mb-3 flex flex-wrap items-baseline gap-x-2 text-2xl text-gray-900">
+      <strong>{h2}</strong>
+      {italic && <i class="font-normal">{italic}</i>}
+    </h2>
+
+    <p class="mb-4 text-gray-600">{p}</p>
+
+    <a
+      href={href}
+      class="font-bold text-[#002B00] underline underline-offset-4 transition-colors hover:text-[#6d8e36]"
+    >
+      Læs mere...
+    </a>
+  </div>
+</article>

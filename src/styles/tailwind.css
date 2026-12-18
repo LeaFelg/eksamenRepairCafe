@@ -6,10 +6,15 @@
 @import "tailwindcss-intersect";
 
 @theme {
-  /* Her tilføjes theme variable // tokens */
+  --font-courier: "Courier Prime", monospace;
 }
 
 @layer base {
+  h1,
+  button {
+    font-family: "Courier Prime", monospace;
+  }
+
   *,
   ::after,
   ::before,
