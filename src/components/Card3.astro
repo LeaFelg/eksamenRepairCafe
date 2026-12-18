@@ -1,0 +1,16 @@
+---
+const { src, alt = "", h3, p } = Astro.props;
+---
+
+<article class="flex flex-col items-center">
+  {src && (
+    <img
+      src={src}
+      alt={alt}
+      class="mb-4 h-40 w-full object-contain object-center"
+    />
+  )}
+
+  <h3 class="px-20 mb-2 w-full text-xl font-semibold text-gray-900">{h3}</h3>
+  <p class="px-20 w-full text-gray-600">{p}</p>
+</article>
